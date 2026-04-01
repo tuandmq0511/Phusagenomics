@@ -1,0 +1,62 @@
+<?php
+
+return [
+    'page_title' => 'Dashboard',
+
+    'export_customers_excel' => 'Xuất Excel khách hàng',
+    'export_report_excel' => 'Xuất báo cáo tổng Excel',
+
+    'stats_orders_heading' => 'Thống kê Orders (Đơn hàng sản phẩm)',
+    'label_month' => 'Tháng',
+    'orders_this_month' => 'Đơn hàng trong tháng',
+    'growth_vs_last_month' => 'Tăng trưởng so với tháng trước',
+    'label_total_orders_count' => 'Tổng số đơn hàng',
+    'orders' => 'Orders',
+    'cancelled_orders_note' => 'Số đơn hủy :count chiếm',
+    'label_total' => 'Total',
+    'total_orders_revenue' => 'Tổng doanh thu Orders',
+    'label_customer' => 'Customer',
+    'total_order_customers' => 'Tổng số khách hàng orders',
+
+    'stats_bookings_heading' => 'Thống kê Bookings (Đặt lịch)',
+    'bookings_this_month' => 'Đặt lịch trong tháng',
+    'label_total_bookings_count' => 'Tổng số đặt lịch',
+    'bookings' => 'Bookings',
+    'cancelled_bookings_note' => 'Số booking hủy :count chiếm',
+    'total_bookings_revenue' => 'Tổng doanh thu Bookings',
+    'total_booking_customers' => 'Tổng số khách hàng bookings',
+
+    'chart_title' => 'Biểu đồ doanh thu năm :year',
+    'chart_btn_year' => 'Biểu đồ năm',
+    'chart_btn_current_month' => 'Tháng hiện tại',
+    'chart_btn_7_days' => '7 ngày gần nhất',
+    'chart_btn_range' => 'Theo thời gian',
+    'date_from' => 'Từ ngày',
+    'date_to' => 'Đến ngày',
+    'filter' => 'Lọc',
+    'chart_side_total_orders' => 'Tổng số đơn hàng',
+
+    'new_orders_list' => 'Danh sách đơn hàng mới',
+    'footnote_discount' => '*Tổng cuối là tổng chưa bao gồm giảm giá',
+    'th_code' => 'Mã',
+    'th_created_at' => 'Ngày tạo',
+    'th_customer' => 'Khách hàng',
+    'th_discount' => 'Giảm giá (vnđ)',
+    'th_total' => 'Tổng cuối (vnđ)',
+
+    'new_bookings_list' => 'Danh sách đặt lịch mới',
+    'th_booking_group' => 'Nhóm booking',
+    'th_booking_date' => 'Ngày đặt',
+    'th_device' => 'Thiết bị',
+    'th_lab' => 'Phòng lab',
+    'th_status' => 'Trạng thái',
+    'status_pending' => 'Chờ xác nhận',
+    'status_confirmed' => 'Đã xác nhận',
+    'status_paid' => 'Đã thanh toán',
+    'status_cancelled' => 'Đã hủy',
+    'no_new_bookings_today' => 'Không có đặt lịch mới trong ngày',
+
+    'chart_dataset_order' => 'Doanh thu Orders',
+    'chart_dataset_booking' => 'Doanh thu Bookings',
+    'chart_tooltip_currency' => 'VNĐ',
+];

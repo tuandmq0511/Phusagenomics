@@ -1,0 +1,63 @@
+[    3626ms] [WARNING] Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters @ https://unpkg.com/swiper/swiper-bundle.min.js:12
+[    3985ms] [ERROR] Failed to load resource: net::ERR_INSUFFICIENT_RESOURCES @ http://127.0.0.1:8000/api/oligo/pricing/settings?t=1770799614607:0
+[    3986ms] [ERROR] ❌ Error fetching pricing API: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:4785:15) @ http://127.0.0.1:8000/single-flourescene-modification.html:4097
+[    3989ms] [ERROR] ❌ Error preloading pricing API data: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:4785:15) @ http://127.0.0.1:8000/single-flourescene-modification.html:4787
+[    4182ms] [ERROR] Failed to load resource: net::ERR_INSUFFICIENT_RESOURCES @ http://127.0.0.1:8000/api/oligo/pricing/settings?t=1770799614956:0
+[    4182ms] [ERROR] ❌ Error fetching pricing API: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at loadValidationSettings (http://127.0.0.1:8000/single-flourescene-modification.html:15210:39)
+    at getValidationLimitsForProductType (http://127.0.0.1:8000/single-flourescene-modification.html:15434:40)
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10254:38)
+    at initEndoExoCounter (http://127.0.0.1:8000/single-flourescene-modification.html:10274:13)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:10275:11) @ http://127.0.0.1:8000/single-flourescene-modification.html:4097
+[    4182ms] [ERROR] 🔍 Error loading validation settings: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at loadValidationSettings (http://127.0.0.1:8000/single-flourescene-modification.html:15210:39)
+    at getValidationLimitsForProductType (http://127.0.0.1:8000/single-flourescene-modification.html:15434:40)
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10254:38)
+    at initEndoExoCounter (http://127.0.0.1:8000/single-flourescene-modification.html:10274:13)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:10275:11) @ http://127.0.0.1:8000/single-flourescene-modification.html:15245
+[    4182ms] [ERROR] 🔍 Error loading validation settings: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at loadValidationSettings (http://127.0.0.1:8000/single-flourescene-modification.html:15210:39)
+    at getValidationLimitsForProductType (http://127.0.0.1:8000/single-flourescene-modification.html:15434:40)
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10254:38)
+    at initEndoExoCounter (http://127.0.0.1:8000/single-flourescene-modification.html:10274:13)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:10275:11) @ http://127.0.0.1:8000/single-flourescene-modification.html:15245
+[    4182ms] [ERROR] 🔍 Error loading validation settings: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at loadValidationSettings (http://127.0.0.1:8000/single-flourescene-modification.html:15210:39)
+    at getValidationLimitsForProductType (http://127.0.0.1:8000/single-flourescene-modification.html:15434:40)
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10254:38)
+    at initEndoExoCounter (http://127.0.0.1:8000/single-flourescene-modification.html:10274:13)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:10275:11) @ http://127.0.0.1:8000/single-flourescene-modification.html:15245
+[    4182ms] [ERROR] 🔍 Error loading validation settings: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at loadValidationSettings (http://127.0.0.1:8000/single-flourescene-modification.html:15210:39)
+    at getValidationLimitsForProductType (http://127.0.0.1:8000/single-flourescene-modification.html:15434:40)
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10254:38)
+    at initEndoExoCounter (http://127.0.0.1:8000/single-flourescene-modification.html:10274:13)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:10275:11) @ http://127.0.0.1:8000/single-flourescene-modification.html:15245
+[    4182ms] [ERROR] Error getting cached pricing data: TypeError: Failed to fetch
+    at http://127.0.0.1:8000/single-flourescene-modification.html:4074:36
+    at getPricingApiData (http://127.0.0.1:8000/single-flourescene-modification.html:4102:7)
+    at loadValidationSettings (http://127.0.0.1:8000/single-flourescene-modification.html:15210:39)
+    at getValidationLimitsForProductType (http://127.0.0.1:8000/single-flourescene-modification.html:15434:40)
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10254:38)
+    at initEndoExoCounter (http://127.0.0.1:8000/single-flourescene-modification.html:10274:13)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/single-flourescene-modification.html:10275:11) @ http://127.0.0.1:8000/single-flourescene-modification.html:4121
+[    4184ms] TypeError: Cannot read properties of null (reading 'min')
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10410:40)
+[    4185ms] TypeError: Cannot read properties of null (reading 'min')
+    at validate (http://127.0.0.1:8000/single-flourescene-modification.html:10410:40)

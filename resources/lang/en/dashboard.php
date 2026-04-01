@@ -1,0 +1,62 @@
+<?php
+
+return [
+    'page_title' => 'Dashboard',
+
+    'export_customers_excel' => 'Export customers (Excel)',
+    'export_report_excel' => 'Export full report (Excel)',
+
+    'stats_orders_heading' => 'Orders statistics (products)',
+    'label_month' => 'Month',
+    'orders_this_month' => 'Orders this month',
+    'growth_vs_last_month' => 'Growth vs previous month',
+    'label_total_orders_count' => 'Total orders',
+    'orders' => 'Orders',
+    'cancelled_orders_note' => ':count cancelled orders account for',
+    'label_total' => 'Total',
+    'total_orders_revenue' => 'Total order revenue',
+    'label_customer' => 'Customer',
+    'total_order_customers' => 'Total ordering customers',
+
+    'stats_bookings_heading' => 'Bookings statistics',
+    'bookings_this_month' => 'Bookings this month',
+    'label_total_bookings_count' => 'Total bookings',
+    'bookings' => 'Bookings',
+    'cancelled_bookings_note' => ':count cancelled bookings account for',
+    'total_bookings_revenue' => 'Total booking revenue',
+    'total_booking_customers' => 'Total booking customers',
+
+    'chart_title' => 'Revenue chart :year',
+    'chart_btn_year' => 'Year chart',
+    'chart_btn_current_month' => 'Current month',
+    'chart_btn_7_days' => 'Last 7 days',
+    'chart_btn_range' => 'Date range',
+    'date_from' => 'From',
+    'date_to' => 'To',
+    'filter' => 'Apply',
+    'chart_side_total_orders' => 'Total orders',
+
+    'new_orders_list' => 'New orders',
+    'footnote_discount' => '*Final total does not include discount',
+    'th_code' => 'Code',
+    'th_created_at' => 'Created',
+    'th_customer' => 'Customer',
+    'th_discount' => 'Discount (VND)',
+    'th_total' => 'Total (VND)',
+
+    'new_bookings_list' => 'New bookings',
+    'th_booking_group' => 'Booking group',
+    'th_booking_date' => 'Date',
+    'th_device' => 'Device',
+    'th_lab' => 'Lab',
+    'th_status' => 'Status',
+    'status_pending' => 'Pending',
+    'status_confirmed' => 'Confirmed',
+    'status_paid' => 'Paid',
+    'status_cancelled' => 'Cancelled',
+    'no_new_bookings_today' => 'No new bookings today',
+
+    'chart_dataset_order' => 'Order revenue',
+    'chart_dataset_booking' => 'Booking revenue',
+    'chart_tooltip_currency' => 'VND',
+];

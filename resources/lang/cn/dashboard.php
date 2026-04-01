@@ -1,0 +1,62 @@
+<?php
+
+return [
+    'page_title' => '控制台',
+
+    'export_customers_excel' => '导出客户 Excel',
+    'export_report_excel' => '导出汇总报表 Excel',
+
+    'stats_orders_heading' => '订单统计（商品）',
+    'label_month' => '本月',
+    'orders_this_month' => '本月订单',
+    'growth_vs_last_month' => '较上月增长',
+    'label_total_orders_count' => '订单总数',
+    'orders' => '订单',
+    'cancelled_orders_note' => '取消订单 :count 占',
+    'label_total' => '合计',
+    'total_orders_revenue' => '订单总收入',
+    'label_customer' => '客户',
+    'total_order_customers' => '下单客户总数',
+
+    'stats_bookings_heading' => '预约统计',
+    'bookings_this_month' => '本月预约',
+    'label_total_bookings_count' => '预约总数',
+    'bookings' => '预约',
+    'cancelled_bookings_note' => '取消预约 :count 占',
+    'total_bookings_revenue' => '预约总收入',
+    'total_booking_customers' => '预约客户总数',
+
+    'chart_title' => ':year 年收入图表',
+    'chart_btn_year' => '年度图',
+    'chart_btn_current_month' => '当月',
+    'chart_btn_7_days' => '7天',
+    'chart_btn_range' => '时间范围',
+    'date_from' => '开始日期',
+    'date_to' => '结束日期',
+    'filter' => '筛选',
+    'chart_side_total_orders' => '订单总数',
+
+    'new_orders_list' => '新订单列表',
+    'footnote_discount' => '*最终合计不含折扣',
+    'th_code' => '编号',
+    'th_created_at' => '创建日',
+    'th_customer' => '客户',
+    'th_discount' => '折扣（越南盾）',
+    'th_total' => '合计（越南盾）',
+
+    'new_bookings_list' => '新预约列表',
+    'th_booking_group' => '预约组',
+    'th_booking_date' => '预约日',
+    'th_device' => '设备',
+    'th_lab' => '实验室',
+    'th_status' => '状态',
+    'status_pending' => '待确认',
+    'status_confirmed' => '已确认',
+    'status_paid' => '已付款',
+    'status_cancelled' => '已取消',
+    'no_new_bookings_today' => '今日无新预约',
+
+    'chart_dataset_order' => '订单收入',
+    'chart_dataset_booking' => '预约收入',
+    'chart_tooltip_currency' => '越南盾',
+];

@@ -1,0 +1,9 @@
+[    2419ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/userfiles/video/danh%20m%E1%BB%A5c/14036622_3840_2160_60fps.mp4:0
+[   10721ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   10721ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   10722ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   10722ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   12177ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   12177ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   12177ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   12177ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0

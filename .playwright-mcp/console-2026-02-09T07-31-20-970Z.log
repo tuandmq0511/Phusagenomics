@@ -1,0 +1,4 @@
+[    4477ms] ReferenceError: updateTotalCost is not defined
+    at updateShippingCost (http://127.0.0.1:8000/thanh-toan.html:906:13)
+    at HTMLInputElement.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:614:17)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:640:29)

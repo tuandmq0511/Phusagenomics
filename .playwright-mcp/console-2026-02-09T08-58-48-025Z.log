@@ -1,0 +1,34 @@
+[    2852ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/userfiles/video/danh%20m%E1%BB%A5c/14036622_3840_2160_60fps.mp4:0
+[   12819ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   12819ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   12821ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   12821ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   15726ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   15726ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   15727ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   15727ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   15758ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   15759ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   15760ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   15760ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   15760ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   15760ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   15761ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   15761ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   70072ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/customer/profile.html:2639
+[   70073ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:2639
+[   70085ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/customer/profile.html:5315
+[   70086ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:5315
+[   70097ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/customer/profile.html:5315
+[   70097ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:5315
+[   70097ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/customer/profile.html:5315
+[   70097ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:5315
+[   70197ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   70197ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   70197ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   70197ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   70198ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   70198ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   70198ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   70198ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[  130369ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:8000/ajax/frontend/notifications:0

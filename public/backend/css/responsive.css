@@ -1,0 +1,877 @@
+/* ============================================
+   BACKEND RESPONSIVE CSS
+   Đảm bảo hiển thị vừa vặn với mọi kích thước màn hình
+   ============================================ */
+
+/* ============================================
+   SIDEBAR RESPONSIVE
+   ============================================ */
+
+/* Tablet breakpoint (768px - 992px) */
+@media (min-width: 768px) and (max-width: 992px) {
+    /* Sidebar vẫn hiển thị nhưng có thể thu gọn */
+    .navbar-default.navbar-static-side {
+        width: 220px;
+        position: fixed;
+        z-index: 2001;
+        height: 100vh;
+        overflow-y: auto;
+    }
+    
+    #page-wrapper {
+        margin-left: 220px !important;
+    }
+    
+    /* Cho phép thu gọn sidebar trên tablet */
+    body.mini-navbar .navbar-default.navbar-static-side {
+        width: 70px;
+    }
+    
+    body.mini-navbar #page-wrapper {
+        margin-left: 70px !important;
+    }
+}
+
+/* Mobile breakpoint (≤767px) */
+@media (max-width: 767px) {
+    /* Sidebar collapse trên mobile - override display: none từ style.css */
+    .navbar-default.navbar-static-side {
+        display: block !important;
+        position: fixed;
+        left: -220px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+        height: 100vh;
+        overflow-y: auto;
+        width: 220px;
+    }
+    
+    .navbar-default.navbar-static-side.mobile-open {
+        left: 0;
+    }
+    
+    /* Page wrapper không có margin khi sidebar ẩn */
+    #page-wrapper {
+        margin-left: 0 !important;
+    }
+    
+    /* Overlay khi sidebar mở */
+    .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        display: none;
+    }
+    
+    .sidebar-overlay.active {
+        display: block;
+    }
+    
+    /* Đảm bảo body không scroll khi sidebar mở */
+    body.sidebar-open {
+        overflow: hidden;
+    }
+}
+
+/* Override style.css media query at 768px */
+@media (max-width: 768px) {
+    /* Override display: none từ style.css */
+    .navbar-static-side {
+        display: block !important;
+    }
+    
+    /* Đảm bảo sidebar có thể toggle */
+    body:not(.mini-navbar) .navbar-static-side {
+        display: block !important;
+    }
+}
+
+/* Very small screens (≤480px) */
+@media (max-width: 480px) {
+    /* Sidebar có thể hẹp hơn trên màn hình rất nhỏ */
+    .navbar-default.navbar-static-side {
+        width: 200px;
+        left: -200px;
+    }
+    
+    .navbar-default.navbar-static-side.mobile-open {
+        left: 0;
+    }
+    
+    /* Menu items nhỏ hơn */
+    .navbar-default.navbar-static-side .nav > li > a {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+    
+    .navbar-default.navbar-static-side .nav-label {
+        font-size: 13px;
+    }
+    
+    /* Profile section nhỏ hơn */
+    .navbar-default.navbar-static-side .profile-element {
+        padding: 15px;
+    }
+    
+    .navbar-default.navbar-static-side .profile-element img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Large tablets and small desktops (993px - 1199px) */
+@media (min-width: 993px) and (max-width: 1199px) {
+    /* Sidebar hoạt động bình thường */
+    .navbar-default.navbar-static-side {
+        width: 220px;
+    }
+    
+    #page-wrapper {
+        margin-left: 220px;
+    }
+    
+    body.mini-navbar .navbar-default.navbar-static-side {
+        width: 70px;
+    }
+    
+    body.mini-navbar #page-wrapper {
+        margin-left: 70px;
+    }
+}
+
+/* ============================================
+   NAVBAR RESPONSIVE
+   ============================================ */
+@media (max-width: 767px) {
+    .navbar-header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .navbar-minimalize {
+        display: block !important;
+    }
+    
+    .navbar-form-custom {
+        flex: 1;
+        margin: 0 10px;
+    }
+    
+    .navbar-form-custom .form-control {
+        width: 100%;
+        font-size: 14px;
+    }
+    
+    /* Search results dropdown responsive */
+    .search-results-dropdown {
+        left: 10px !important;
+        right: 10px !important;
+        max-width: calc(100% - 20px);
+    }
+    
+    /* Top links responsive */
+    .navbar-top-links {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+    
+    .navbar-top-links > li {
+        margin-right: 5px;
+    }
+    
+    .navbar-top-links > li > a {
+        padding: 15px 8px;
+        font-size: 14px;
+    }
+    
+    /* Language selector responsive */
+    .language-item {
+        width: 30px !important;
+        height: 30px !important;
+        margin-left: 5px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-top-links > li > a {
+        padding: 15px 5px;
+    }
+    
+    .navbar-top-links .count-info .label {
+        font-size: 10px;
+        padding: 2px 4px;
+    }
+}
+
+/* ============================================
+   TABLES RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    /* Tất cả tables trong ibox-content */
+    .ibox-content .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .ibox-content table {
+        min-width: 600px;
+    }
+    
+    /* Table với nhiều cột */
+    .table-order-detail {
+        font-size: 12px;
+    }
+    
+    .table-order-detail th,
+    .table-order-detail td {
+        padding: 8px 4px;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .ibox-content table {
+        min-width: 500px;
+        font-size: 11px;
+    }
+    
+    .table-order-detail {
+        font-size: 11px;
+    }
+    
+    .table-order-detail th,
+    .table-order-detail td {
+        padding: 6px 3px;
+    }
+}
+
+@media (max-width: 480px) {
+    .ibox-content table {
+        min-width: 400px;
+        font-size: 10px;
+    }
+    
+    /* Stack table columns on very small screens */
+    .table-responsive table {
+        display: block;
+    }
+    
+    .table-responsive thead,
+    .table-responsive tbody,
+    .table-responsive tr {
+        display: block;
+    }
+    
+    .table-responsive td,
+    .table-responsive th {
+        display: block;
+        text-align: left;
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .table-responsive td:before {
+        content: attr(data-label) ": ";
+        font-weight: bold;
+        display: inline-block;
+        width: 100px;
+    }
+}
+
+/* ============================================
+   FORMS RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    /* Form rows stack on tablet */
+    .form-row .col-lg-6,
+    .form-row .col-lg-4,
+    .form-row .col-lg-3 {
+        margin-bottom: 15px;
+    }
+    
+    /* Select2 responsive */
+    .select2-container {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Form groups full width on mobile */
+    .form-group,
+    .form-row {
+        margin-bottom: 15px;
+    }
+    
+    /* Input fields */
+    .form-control {
+        font-size: 16px; /* Prevent zoom on iOS */
+    }
+    
+    /* Buttons stack vertically */
+    .btn-group {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn-group .btn {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    /* Filter wrapper */
+    .filter-wrapper {
+        flex-direction: column;
+    }
+    
+    .filter-wrapper > * {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+/* ============================================
+   MODALS RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .modal-dialog {
+        margin: 10px;
+        max-width: calc(100% - 20px);
+    }
+    
+    .modal-content {
+        border-radius: 8px;
+    }
+    
+    .modal-header {
+        padding: 15px;
+    }
+    
+    .modal-title {
+        font-size: 18px;
+    }
+    
+    .modal-body {
+        padding: 15px;
+        max-height: calc(100vh - 200px);
+        overflow-y: auto;
+    }
+    
+    .modal-footer {
+        padding: 10px 15px;
+        flex-direction: column;
+    }
+    
+    .modal-footer .btn {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    .modal-footer .btn:last-child {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .modal-dialog {
+        margin: 5px;
+        max-width: calc(100% - 10px);
+    }
+    
+    .modal-header {
+        padding: 10px;
+    }
+    
+    .modal-title {
+        font-size: 16px;
+    }
+    
+    .modal-body {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+/* ============================================
+   ORDER DETAIL RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .order-info-section {
+        margin-bottom: 15px;
+    }
+    
+    .order-summary .row > div {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .order-info-section {
+        padding: 10px;
+    }
+    
+    .order-info-section .summary-title {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+    
+    .order-info-section div {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+    
+    /* Actions sticky */
+    .actions-sticky {
+        position: relative;
+        padding: 10px 0;
+    }
+    
+    .actions-sticky .d-flex {
+        flex-direction: column;
+    }
+    
+    .actions-sticky .btn {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    .actions-sticky .btn:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* ============================================
+   CREATE ORDER FORM RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .order-create-form .col-xl-3,
+    .order-create-form .col-xl-9 {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .order-create-form .col-xl-3 {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Product table responsive */
+    #product-table-body .product-row td {
+        display: block;
+        width: 100%;
+        padding: 8px;
+    }
+    
+    #product-table-body .product-row td:first-child {
+        border-top: 2px solid #ddd;
+    }
+    
+    /* Summary responsive */
+    .order-summary .summary-line {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .order-summary .summary-line > * {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+/* ============================================
+   CUSTOMER/USER FORM RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .panel-head {
+        margin-bottom: 20px;
+    }
+    
+    .panel-title {
+        font-size: 18px;
+    }
+    
+    .panel-description {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .panel-head {
+        text-align: center;
+    }
+    
+    .form-row .col-lg-6,
+    .form-row .col-lg-4,
+    .form-row .col-lg-3 {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    /* Code input responsive */
+    .code {
+        width: 100%;
+    }
+    
+    .code-input {
+        width: 100%;
+    }
+}
+
+/* ============================================
+   DASHBOARD COMPONENTS RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .ibox {
+        margin-bottom: 15px;
+    }
+    
+    .ibox-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .ibox-title h5 {
+        margin-bottom: 10px;
+    }
+    
+    .ibox-title .uk-flex {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 768px) {
+    .ibox-title {
+        padding: 10px 15px;
+    }
+    
+    .ibox-content {
+        padding: 15px;
+    }
+    
+    /* Breadcrumb responsive */
+    .breadcrumb {
+        font-size: 12px;
+        padding: 8px 15px;
+    }
+    
+    /* Toolbox responsive */
+    .toolbox {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .toolbox > * {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}
+
+/* ============================================
+   NOTIFICATIONS DROPDOWN RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .dropdown-menu {
+        max-width: calc(100vw - 20px);
+        left: auto !important;
+        right: 10px !important;
+    }
+    
+    .dropdown-messages-box {
+        padding: 10px;
+    }
+    
+    .dropdown-messages-box img {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* ============================================
+   FILTER COMPONENTS RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .filter-wrapper {
+        flex-wrap: wrap;
+    }
+    
+    .filter-wrapper .form-control,
+    .filter-wrapper .select2-container,
+    .filter-wrapper .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .filter-wrapper .perpage {
+        width: 100%;
+    }
+}
+
+/* ============================================
+   PAGINATION RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .pagination > li {
+        margin: 2px;
+    }
+    
+    .pagination > li > a,
+    .pagination > li > span {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+}
+
+/* ============================================
+   TABLES RESPONSIVE - GENERAL
+   ============================================ */
+/* Wrap all tables in responsive container */
+.ibox-content > table,
+.ibox-content .table {
+    width: 100%;
+}
+
+/* Ensure tables are wrapped in responsive div */
+@media (max-width: 992px) {
+    .ibox-content > table:not(.table-responsive table),
+    .ibox-content .table:not(.table-responsive table) {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    /* Hide less important columns on tablet */
+    .table th.hide-md,
+    .table td.hide-md {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Make all tables scrollable on mobile */
+    .ibox-content > table,
+    .ibox-content .table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+    
+    .ibox-content > table thead,
+    .ibox-content > table tbody,
+    .ibox-content > table tr,
+    .ibox-content .table thead,
+    .ibox-content .table tbody,
+    .ibox-content .table tr {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+    }
+    
+    /* Reduce padding on mobile */
+    .table th,
+    .table td {
+        padding: 8px 6px !important;
+        font-size: 12px;
+    }
+    
+    /* Make product name column responsive */
+    .table td[style*="width:700px"],
+    .table th[style*="width:700px"] {
+        max-width: 200px !important;
+        width: auto !important;
+        white-space: normal;
+        word-wrap: break-word;
+    }
+    
+    /* Stack product info on mobile */
+    .uk-flex.uk-flex-middle {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .image-product {
+        margin-bottom: 8px;
+    }
+    
+    /* Hide less important columns */
+    .table th.hide-sm,
+    .table td.hide-sm {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .table th,
+    .table td {
+        padding: 6px 4px !important;
+        font-size: 11px;
+    }
+    
+    /* Further reduce product name width */
+    .table td[style*="width:700px"],
+    .table th[style*="width:700px"] {
+        max-width: 150px !important;
+    }
+    
+    /* Make buttons smaller */
+    .table .btn {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+    
+    .table .btn i {
+        font-size: 10px;
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+@media (max-width: 768px) {
+    /* Hide on mobile */
+    .hidden-mobile {
+        display: none !important;
+    }
+    
+    /* Show only on mobile */
+    .visible-mobile {
+        display: block !important;
+    }
+    
+    /* Full width on mobile */
+    .full-width-mobile {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    /* Stack on mobile */
+    .stack-mobile {
+        flex-direction: column !important;
+    }
+    
+    /* Center on mobile */
+    .center-mobile {
+        text-align: center !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .visible-mobile {
+        display: none !important;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+@media print {
+    .navbar-default,
+    .sidebar,
+    .footer,
+    .btn,
+    .actions-sticky {
+        display: none !important;
+    }
+    
+    #page-wrapper {
+        margin-left: 0 !important;
+    }
+    
+    .ibox {
+        border: none;
+        box-shadow: none;
+    }
+    
+    .ibox-title {
+        border-bottom: 1px solid #ddd;
+    }
+}
+
+/* ============================================
+   LANDSCAPE ORIENTATION
+   ============================================ */
+@media (max-width: 768px) and (orientation: landscape) {
+    .modal-dialog {
+        max-height: 90vh;
+    }
+    
+    .modal-body {
+        max-height: calc(90vh - 150px);
+        overflow-y: auto;
+    }
+}
+
+/* ============================================
+   TOUCH DEVICE OPTIMIZATIONS
+   ============================================ */
+@media (hover: none) and (pointer: coarse) {
+    /* Larger touch targets */
+    .btn {
+        min-height: 44px;
+        padding: 10px 15px;
+    }
+    
+    .navbar-top-links > li > a {
+        min-height: 44px;
+        padding: 12px 10px;
+    }
+    
+    /* Better spacing for touch */
+    .form-control,
+    .select2-container .select2-selection--single {
+        min-height: 44px;
+    }
+    
+    /* Remove hover effects on touch devices */
+    .btn:hover,
+    .navbar-top-links > li > a:hover {
+        background-color: inherit;
+    }
+}
+
+/* ============================================
+   HIGH DPI DISPLAYS
+   ============================================ */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .ibox {
+        border-width: 0.5px;
+    }
+    
+    .table th,
+    .table td {
+        border-width: 0.5px;
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY IMPROVEMENTS
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ============================================
+   DARK MODE SUPPORT (Future)
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+    /* Can be implemented later if needed */
+}
+

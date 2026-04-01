@@ -1,0 +1,16 @@
+[    3177ms] ReferenceError: updateTotalCost is not defined
+    at updateShippingCost (http://127.0.0.1:8000/thanh-toan.html:906:13)
+    at HTMLInputElement.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:614:17)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:640:29)
+[  176680ms] [WARNING] Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters @ https://unpkg.com/swiper/swiper-bundle.min.js:12
+[  178692ms] [WARNING] Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters @ https://unpkg.com/swiper/swiper-bundle.min.js:12
+[  179047ms] ReferenceError: updateTotalCost is not defined
+    at updateShippingCost (http://127.0.0.1:8000/thanh-toan.html:906:13)
+    at HTMLInputElement.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:614:17)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:640:29)
+[  184284ms] [WARNING] Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters @ https://unpkg.com/swiper/swiper-bundle.min.js:12
+[  186327ms] [WARNING] Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters @ https://unpkg.com/swiper/swiper-bundle.min.js:12
+[  187719ms] ReferenceError: updateTotalCost is not defined
+    at updateShippingCost (http://127.0.0.1:8000/thanh-toan.html:906:13)
+    at HTMLInputElement.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:614:17)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:640:29)

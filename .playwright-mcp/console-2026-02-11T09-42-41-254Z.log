@@ -1,0 +1,5 @@
+[    3459ms] [WARNING] Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters @ https://unpkg.com/swiper/swiper-bundle.min.js:12
+[    3926ms] [WARNING] Required functions not yet available, retrying... @ http://127.0.0.1:8000/endo-exo-modification.html:16876
+[    4623ms] [WARNING] Required functions not yet available, retrying... @ http://127.0.0.1:8000/endo-exo-modification.html:16876
+[    6677ms] [WARNING] Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters @ https://unpkg.com/swiper/swiper-bundle.min.js:12
+[   40370ms] [ERROR] ❌ ERROR: [Vui lòng chọn ít nhất một loại modification (5' hoặc 3').] @ http://127.0.0.1:8000/endo-exo-modification.html:7417

@@ -1,0 +1,413 @@
+### Page state
+- Page URL: http://127.0.0.1:8000/
+- Page Title: Công Ty Cổ Phần Phù Sa Genomics
+- Page Snapshot:
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Phusa Genomics Logo" [ref=e7] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000
+        - img "Phusa Genomics Logo" [ref=e8]
+      - navigation [ref=e9]:
+        - list [ref=e10]:
+          - listitem [ref=e11]:
+            - link "Về CHúNG TôI " [ref=e12] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/#.html
+              - text: Về CHúNG TôI
+              - generic [ref=e13]: 
+          - listitem [ref=e14]:
+            - link "SảN PHẩM" [ref=e15] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/san-pham.html
+          - listitem [ref=e16]:
+            - link "TIN TứC " [ref=e17] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/#.html
+              - text: TIN TứC
+              - generic [ref=e18]: 
+          - listitem [ref=e19]:
+            - link "OPCEN" [ref=e20] [cursor=pointer]:
+              - /url: http://127.0.0.1:8000/lab-booking.html
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23] [cursor=pointer]: 
+          - textbox "Tìm kiếm..." [ref=e24]
+        - link " Đăng nhập" [ref=e26] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/customer/login.html
+          - generic [ref=e27]: 
+          - generic [ref=e28]: Đăng nhập
+        - link "" [ref=e30] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/gio-hang.html
+          - generic [ref=e31]: 
+        - generic [ref=e32] [cursor=pointer]:
+          - generic [ref=e34]: Vi
+          - generic [ref=e35]:
+            - link "Vi" [ref=e36]:
+              - /url: http://127.0.0.1:8000/lang/vn
+            - link "En" [ref=e37]:
+              - /url: http://127.0.0.1:8000/lang/en
+  - generic [ref=e39]:
+    - list [ref=e40]:
+      - listitem [ref=e41]:
+        - link "Về CHúNG TôI " [ref=e42] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/#.html
+          - text: Về CHúNG TôI
+          - generic [ref=e43]: 
+      - listitem [ref=e44]:
+        - link "SảN PHẩM" [ref=e45] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/san-pham.html
+      - listitem [ref=e46]:
+        - link "TIN TứC " [ref=e47] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/#.html
+          - text: TIN TứC
+          - generic [ref=e48]: 
+      - listitem [ref=e49]:
+        - link "OPCEN" [ref=e50] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/lab-booking.html
+    - generic [ref=e51]:
+      - generic [ref=e52]:
+        - generic [ref=e53] [cursor=pointer]: 
+        - textbox "Tìm kiếm..." [ref=e54]
+      - link " Đăng nhập" [ref=e56] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/customer/login.html
+        - generic [ref=e57]: 
+        - generic [ref=e58]: Đăng nhập
+      - link "" [ref=e60] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/gio-hang.html
+        - generic [ref=e61]: 
+      - generic [ref=e63] [cursor=pointer]:
+        - generic [ref=e65]: Vi
+        - generic [ref=e66]:
+          - link "Vi" [ref=e67]:
+            - /url: http://127.0.0.1:8000/lang/vn
+          - link "En" [ref=e68]:
+            - /url: http://127.0.0.1:8000/lang/en
+  - generic [ref=e69]:
+    - generic:
+      - link "":
+        - /url: https://facebook.com/phusagenomics
+        - generic: 
+      - link "":
+        - /url: https://youtube.com/@phusagenomics
+        - generic: 
+      - link "":
+        - /url: mailto:info@phusagenomics.com
+        - generic: 
+      - link "":
+        - /url: tel:+84123456789
+        - generic: 
+      - generic:
+        - link "":
+          - /url: "#"
+          - generic: 
+    - button "" [ref=e70] [cursor=pointer]:
+      - generic [ref=e71]: 
+  - banner "Hero section" [ref=e72]:
+    - region "Hero slider" [ref=e73]:
+      - group "1 / 1" [ref=e75]:
+        - button "Bật tiếng video" [ref=e77] [cursor=pointer]:
+          - generic [ref=e79]: 
+          - text: 
+    - generic:
+      - heading "ĐỒNG HÀNH CÙNG KHOA HỌC VIỆT" [level=1] [ref=e80]:
+        - text: ĐỒNG HÀNH CÙNG
+        - text: KHOA HỌC VIỆT
+      - paragraph
+      - generic [ref=e81]:
+        - button "Đăng ký nhận thông tin" [ref=e82] [cursor=pointer]: ĐĂNG KÝ
+        - button "Liên hệ với chúng tôi" [ref=e83] [cursor=pointer]: LIÊN HỆ
+    - button "Cuộn xuống phần tiếp theo" [ref=e84] [cursor=pointer]:
+      - generic: 
+  - generic [ref=e86]:
+    - generic [ref=e87]:
+      - generic [ref=e88] [cursor=pointer]:
+        - img "Giáo Dục" [ref=e90]
+        - generic [ref=e93]: GIáO DụC
+        - generic [ref=e95]: 
+      - generic [ref=e96] [cursor=pointer]:
+        - img "Nghiên Cứu" [ref=e98]
+        - generic [ref=e101]: NGHIêN CứU
+        - generic [ref=e103]: 
+      - generic [ref=e104] [cursor=pointer]:
+        - img "Dịch Vụ" [ref=e106]
+        - generic [ref=e109]: DịCH Vụ
+        - generic [ref=e111]: 
+      - generic [ref=e112] [cursor=pointer]:
+        - img "Nông Nghiệp" [ref=e114]
+        - generic [ref=e117]: NôNG NGHIệP
+        - generic [ref=e119]: 
+    - generic [ref=e121]:
+      - generic "Bật âm thanh" [ref=e123] [cursor=pointer]:
+        - generic [ref=e124]: 
+      - generic "Phóng to màn hình" [ref=e125] [cursor=pointer]:
+        - generic [ref=e126]: 
+  - generic [ref=e128]:
+    - heading "Nghiên Cứu Nổi Bật" [level=1] [ref=e129]
+    - generic [ref=e130]:
+      - generic [ref=e132] [cursor=pointer]:
+        - img "Tổ Chức PCR Workshop Tại Trường Đại Học Cần Thơ" [ref=e133]
+        - generic [ref=e135]:
+          - heading "Tổ Chức PCR Workshop Tại Trường Đại Học Cần Thơ" [level=2] [ref=e136]
+          - paragraph [ref=e137]: Tổ Chức PCR Workshop Tại Trường Đại Học Cần Thơ
+      - generic [ref=e139] [cursor=pointer]:
+        - img "TỔ CHỨC PCR WORKSHOP TẠI CÁC TRƯỜNG ĐẠI HỌC KHU VỰC HÀ NỘI" [ref=e140]
+        - generic [ref=e142]:
+          - heading "TỔ CHỨC PCR WORKSHOP TẠI CÁC TRƯỜNG ĐẠI HỌC KHU VỰC HÀ NỘI" [level=2] [ref=e143]
+          - paragraph [ref=e144]: TỔ CHỨC PCR WORKSHOP TẠI CÁC TRƯỜNG ĐẠI HỌC KHU VỰC HÀ NỘI
+      - generic [ref=e146] [cursor=pointer]:
+        - img "TỔ CHỨC PCR WORKSHOP TẠI HỌC VIỆN NÔNG NGHIỆP VIỆT NAM" [ref=e147]
+        - generic [ref=e149]:
+          - heading "TỔ CHỨC PCR WORKSHOP TẠI HỌC VIỆN NÔNG NGHIỆP VIỆT NAM" [level=2] [ref=e150]
+          - paragraph [ref=e151]: TỔ CHỨC PCR WORKSHOP TẠI HỌC VIỆN NÔNG NGHIỆP VIỆT NAM
+  - generic [ref=e152]:
+    - generic [ref=e153]:
+      - heading "Sản phẩm" [level=1] [ref=e154]
+      - generic [ref=e155]:
+        - 'link "Máy PCR P48 Mã sản phẩm: P48 Máy PCR P48 (máy nhân bản DNA) Ứng dụng: Khuếch đại ADN, nhâ... Chi tiết Máy PCR P48" [ref=e156] [cursor=pointer]':
+          - /url: http://127.0.0.1:8000/bai-viet-may-pcr-p48.html
+          - generic [ref=e157]:
+            - generic [ref=e158]:
+              - heading "Máy PCR P48" [level=1] [ref=e159]
+              - paragraph [ref=e160]: "Mã sản phẩm: P48 Máy PCR P48 (máy nhân bản DNA) Ứng dụng: Khuếch đại ADN, nhâ..."
+              - generic [ref=e161]: Chi tiết
+            - img "Máy PCR P48" [ref=e163]
+        - 'link "Bộ máy xét nghiệm PCR di động Mã sản phẩm: PCR-Mobile Hệ thống PCR di động là lựa chọn tối ưu trong việc ki... Chi tiết Bộ máy xét nghiệm PCR di động" [ref=e164] [cursor=pointer]':
+          - /url: http://127.0.0.1:8000/bai-viet-bo-may-xet-nghiem-pcr-di-dong.html
+          - generic [ref=e165]:
+            - generic [ref=e166]:
+              - heading "Bộ máy xét nghiệm PCR di động" [level=2] [ref=e167]
+              - paragraph [ref=e168]: "Mã sản phẩm: PCR-Mobile Hệ thống PCR di động là lựa chọn tối ưu trong việc ki..."
+              - generic [ref=e169]: Chi tiết
+            - img "Bộ máy xét nghiệm PCR di động" [ref=e171]
+        - 'link "Spotcheck SC48 Mã sản phẩm: SC48 Thiết bị có những ưu điểm vượt trội so với quy trình PCR tr... Chi tiết Spotcheck SC48" [ref=e172] [cursor=pointer]':
+          - /url: http://127.0.0.1:8000/spotcheck-sc48.html
+          - generic [ref=e173]:
+            - generic [ref=e174]:
+              - heading "Spotcheck SC48" [level=2] [ref=e175]
+              - paragraph [ref=e176]: "Mã sản phẩm: SC48 Thiết bị có những ưu điểm vượt trội so với quy trình PCR tr..."
+              - generic [ref=e177]: Chi tiết
+            - img "Spotcheck SC48" [ref=e179]
+    - generic [ref=e181]:
+      - heading "TIN TỨC" [level=1] [ref=e182]
+      - generic:
+        - link "Mini LAB Xét Nghiệm Bệnh Thủy Sản Bằng Công Nghệ PCR":
+          - /url: http://127.0.0.1:8000/mini-lab-xet-nghiem-benh-thuy-san-bang-cong-nghe-pcr.html
+          - img "Mini LAB Xét Nghiệm Bệnh Thủy Sản Bằng Công Nghệ PCR"
+      - generic:
+        - link "OLIGONUCLEOTIDE - Lịch Sử Hình Thành Và Phát Triển":
+          - /url: http://127.0.0.1:8000/oligonucleotide-lich-su-hinh-thanh-va-phat-trien.html
+          - img "OLIGONUCLEOTIDE - Lịch Sử Hình Thành Và Phát Triển"
+      - generic:
+        - link "aa":
+          - /url: http://127.0.0.1:8000/aa.html
+          - img "aa"
+      - link "text 3" [ref=e194] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/test-3.html
+        - img "text 3" [ref=e195]
+      - link "test 4" [ref=e197] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/test-4.html
+        - img "test 4" [ref=e198]
+      - 'link "Hội thảo: Sử dụng công nghệ PCR SPOTCHECK trong tầm soát bệnh thường gặp trên tôm thẻ chân trắng" [ref=e487] [cursor=pointer]':
+        - /url: http://127.0.0.1:8000/hoi-thao-su-dung-cong-nghe-pcr-spotcheck-trong-tam-soat-benh-thuong-gap-tren-tom-the-chan-trang.html
+        - 'img "Hội thảo: Sử dụng công nghệ PCR SPOTCHECK trong tầm soát bệnh thường gặp trên tôm thẻ chân trắng" [ref=e488]'
+      - link "Cách mạng Công Nghệ Sinh Học Phân Tử – Tương Lai Của Y Học và Nghiên Cứu Khoa Học!" [ref=e500] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/cach-mang-cong-nghe-sinh-hoc-phan-tu-tuong-lai-cua-y-hoc-va-nghien-cuu-khoa-hoc.html
+        - img "Cách mạng Công Nghệ Sinh Học Phân Tử – Tương Lai Của Y Học và Nghiên Cứu Khoa Học!" [ref=e501]
+      - generic [ref=e520]:
+        - text: "Hội thảo: Sử dụng công nghệ PCR SPOTCHECK trong tầm soát bệnh thường gặp trên tôm thẻ chân trắng"
+        - link "Xem thêm" [ref=e521] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/hoi-thao-su-dung-cong-nghe-pcr-spotcheck-trong-tam-soat-benh-thuong-gap-tren-tom-the-chan-trang.html
+      - link "Tab Background Hoạt động cộng đồng Previous" [ref=e202] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/hoat-dong-cong-dong.html
+        - img "Tab Background"
+        - generic [ref=e203]: Hoạt động cộng đồng
+        - img "Previous" [ref=e205]
+      - link "Tab Background Tin tức mới Next" [ref=e206] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/tin-tuc-moi.html
+        - img "Tab Background"
+        - generic [ref=e207]: Tin tức mới
+        - img "Next" [ref=e209]
+      - generic [ref=e210] [cursor=pointer]:
+        - img "Slide Control"
+  - generic [ref=e225]:
+    - img "CLRRI brand logo" [ref=e228]
+    - img "CTU brand logo" [ref=e231]
+    - img "CTUMP brand logo" [ref=e234]
+    - img "Eurogentec brand logo" [ref=e237]
+    - img "KHTN brand logo" [ref=e240]
+    - img "Millipore Sigma brand logo" [ref=e243]
+    - img "T4Oligo brand logo" [ref=e246]
+    - img "Utah brand logo" [ref=e249]
+    - img "Vien Han Lam brand logo" [ref=e252]
+    - img "Yale brand logo" [ref=e255]
+    - img "CLRRI brand logo" [ref=e258]
+    - img "CTU brand logo" [ref=e261]
+    - img "CTUMP brand logo" [ref=e264]
+    - img "Eurogentec brand logo" [ref=e267]
+    - img "KHTN brand logo" [ref=e270]
+    - img "Millipore Sigma brand logo" [ref=e273]
+    - img "T4Oligo brand logo" [ref=e276]
+    - img "Utah brand logo" [ref=e279]
+    - img "Vien Han Lam brand logo" [ref=e282]
+    - img "Yale brand logo" [ref=e285]
+    - img "CLRRI brand logo" [ref=e288]
+    - img "CTU brand logo" [ref=e291]
+    - img "CTUMP brand logo" [ref=e294]
+    - img "Eurogentec brand logo" [ref=e297]
+    - img "KHTN brand logo" [ref=e300]
+    - img "Millipore Sigma brand logo" [ref=e303]
+    - img "T4Oligo brand logo" [ref=e306]
+    - img "Utah brand logo" [ref=e309]
+    - img "Vien Han Lam brand logo" [ref=e312]
+    - img "Yale brand logo" [ref=e315]
+    - img "CLRRI brand logo" [ref=e318]
+    - img "CTU brand logo" [ref=e321]
+    - img "CTUMP brand logo" [ref=e324]
+    - img "Eurogentec brand logo" [ref=e327]
+    - img "KHTN brand logo" [ref=e330]
+    - img "Millipore Sigma brand logo" [ref=e333]
+    - img "T4Oligo brand logo" [ref=e336]
+    - img "Utah brand logo" [ref=e339]
+    - img "Vien Han Lam brand logo" [ref=e342]
+    - img "Yale brand logo" [ref=e345]
+    - img "CLRRI brand logo" [ref=e348]
+    - img "CTU brand logo" [ref=e351]
+    - img "CTUMP brand logo" [ref=e354]
+    - img "Eurogentec brand logo" [ref=e357]
+    - img "KHTN brand logo" [ref=e360]
+    - img "Millipore Sigma brand logo" [ref=e363]
+    - img "T4Oligo brand logo" [ref=e366]
+    - img "Utah brand logo" [ref=e369]
+    - img "Vien Han Lam brand logo" [ref=e372]
+    - img "Yale brand logo" [ref=e375]
+  - contentinfo [ref=e376]:
+    - contentinfo [ref=e377]:
+      - generic [ref=e379]:
+        - heading "LIÊN HỆ VỚI CHÚNG TÔI" [level=2] [ref=e380]
+        - generic [ref=e381]:
+          - generic [ref=e382]:
+            - img "Location Icon" [ref=e384]
+            - generic [ref=e385]: Địa chỉ
+            - generic [ref=e386]: K1.15-16, Võ Nguyên Giáp, phường Phú Thứ, quận Cái Răng, TP. Cần Thơ.
+          - generic [ref=e387]:
+            - img "Email Icon" [ref=e389]
+            - generic [ref=e390]: Email
+            - generic [ref=e391]: demo@phusagenomics.com
+          - generic [ref=e392]:
+            - img "Phone Icon" [ref=e394]
+            - generic [ref=e395]: Hotline
+            - generic [ref=e396]: "02926515678"
+          - generic [ref=e397]:
+            - img "Clock Icon" [ref=e399]
+            - generic [ref=e400]: Giờ làm việc
+            - generic [ref=e401]:
+              - text: Thứ Hai - Thứ Sáu
+              - text: 7:00 sáng - 5:00 chiều
+      - generic [ref=e403]:
+        - img [ref=e405]
+        - generic [ref=e408]:
+          - paragraph [ref=e409]: Đăng ký để nhận những thông tin khuyến mãi, chiết khấu hấp dẫn
+          - generic [ref=e410]:
+            - textbox "Nhập email của bạn" [ref=e411]
+            - button "Xác nhận" [ref=e412] [cursor=pointer]
+      - generic [ref=e414]:
+        - generic [ref=e415]:
+          - heading "Đặt Hàng" [level=3] [ref=e416]
+          - list [ref=e417]:
+            - listitem [ref=e418]:
+              - link "Thông tin đơn hàng" [ref=e419] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/lich-su-mua-hang.html
+            - listitem [ref=e420]:
+              - link "Hỗ trợ đơn hàng" [ref=e421] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/lien-he.html
+            - listitem [ref=e422]:
+              - link "Đặt hàng nhanh" [ref=e423] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/san-pham.html
+            - listitem [ref=e424]:
+              - link "Lưu trữ đơn hàng" [ref=e425] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/lich-su-mua-hang.html
+            - listitem [ref=e426]:
+              - link "Quỹ tích lũy" [ref=e427] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/accumulated-fund.html
+        - generic [ref=e428]:
+          - heading "Hỗ Trợ" [level=3] [ref=e429]
+          - list [ref=e430]:
+            - listitem [ref=e431]:
+              - link "Trung tâm hỗ trợ" [ref=e432] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e433]:
+              - link "Liên hệ" [ref=e434] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e435]:
+              - link "Hỗ trợ kỹ thuật" [ref=e436] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e437]:
+              - link "Mẫu biểu văn bản" [ref=e438] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e439]:
+              - link "Báo cáo vấn đề website" [ref=e440] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+        - generic [ref=e441]:
+          - heading "Tài Nguyên" [level=3] [ref=e442]
+          - list [ref=e443]:
+            - listitem [ref=e444]:
+              - link "Trung tâm học thuật" [ref=e445] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e446]:
+              - link "Đào tạo PCR" [ref=e447] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e448]:
+              - link "Thông tin khuyến mãi" [ref=e449] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e450]:
+              - link "Sự kiện" [ref=e451] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e452]:
+              - link "Socialmedia" [ref=e453] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+        - generic [ref=e454]:
+          - heading "Về Phù Sa Group" [level=3] [ref=e455]
+          - list [ref=e456]:
+            - listitem [ref=e457]:
+              - link "Về chúng tôi" [ref=e458] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e459]:
+              - link "Tuyển dụng" [ref=e460] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e461]:
+              - link "Hợp tác" [ref=e462] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e463]:
+              - link "Tin tức" [ref=e464] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e465]:
+              - link "Chứng nhận" [ref=e466] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+        - generic [ref=e467]:
+          - heading "Danh Mục" [level=3] [ref=e468]
+          - list [ref=e469]:
+            - listitem [ref=e470]:
+              - link "Công nghệ Phù Sa" [ref=e471] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e472]:
+              - link "Hệ thống tự động hóa" [ref=e473] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e474]:
+              - link "Sinh phầm" [ref=e475] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e476]:
+              - link "Dịch vụ" [ref=e477] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+            - listitem [ref=e478]:
+              - link "OPCen" [ref=e479] [cursor=pointer]:
+                - /url: http://127.0.0.1:8000/#.html
+      - paragraph [ref=e481]: © 2025 Bản Quyền Thuộc Về Công Ty Cổ Phần Phù Sa Genomics
+  - generic [ref=e482]:
+    - button "Chat với admin" [ref=e483] [cursor=pointer]:
+      - generic [ref=e485]: 
+    - text:    
+  - generic:
+    - button "Cuộn lên" [disabled] [ref=e493]:
+      - img [ref=e494]
+    - button "Cuộn xuống" [ref=e496] [cursor=pointer]:
+      - img [ref=e497]
+```

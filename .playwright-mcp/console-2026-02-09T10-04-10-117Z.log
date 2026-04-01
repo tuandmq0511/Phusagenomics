@@ -1,0 +1,38 @@
+[    6208ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/userfiles/video/danh%20m%E1%BB%A5c/14036622_3840_2160_60fps.mp4:0
+[   18920ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/userfiles/video/danh%20m%E1%BB%A5c/14036622_3840_2160_60fps.mp4:0
+[   23030ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   23030ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   23031ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   23031ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   24253ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   24254ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   24254ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   24254ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[  186969ms] [ERROR] Error fetching notifications: Failed to fetch @ http://127.0.0.1:8000/frontend/js/phusa-header.js?v=1.0.1:887
+[  186971ms] [ERROR] Error loading admin messages: TypeError: Failed to fetch
+    at window.fetch (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1177:39)
+    at loadAdminMessages (http://127.0.0.1:8000/:9904:5)
+    at http://127.0.0.1:8000/:9826:13 @ http://127.0.0.1:8000/:9952
+[  188393ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/userfiles/video/danh%20m%E1%BB%A5c/14036622_3840_2160_60fps.mp4:0
+[  189830ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[  189830ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[  189831ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[  189831ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[  190648ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[  190648ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[  190648ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[  190648ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[  222098ms] [WARNING] loadAdminMessages: No data in response: {success: false, message: Lỗi kết nối database. Vui lòng thử lại sau. (SQLST…97 and `customers`.`deleted_at` is null limit 1))} @ http://127.0.0.1:8000/:9948
+[  222315ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at child.<anonymous> (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:2249:78)
+    at child.set (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:159:52)
+    at child.<anonymous> (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:291:40)
+    at child.set (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:159:52)
+    at Array.<anonymous> (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:996:42)
+    at w.each (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:2:2623)
+    at child.dataChangeHandler (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:990:15)
+    at child.showDataSet (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:978:18)
+    at child.addDataSet (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:937:22)
+    at Object.success (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:954:22)
+[  229116ms] [WARNING] loadAdminMessages: No data in response: {success: false, message: Lỗi kết nối database. Vui lòng thử lại sau. (SQLST…97 and `customers`.`deleted_at` is null limit 1))} @ http://127.0.0.1:8000/:9948
+[  237084ms] [WARNING] loadAdminMessages: No data in response: {success: false, message: Lỗi kết nối database. Vui lòng thử lại sau. (SQLST…97 and `customers`.`deleted_at` is null limit 1))} @ http://127.0.0.1:8000/:9948

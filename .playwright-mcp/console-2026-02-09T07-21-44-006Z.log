@@ -1,0 +1,8 @@
+[    1602ms] ReferenceError: updateTotalCost is not defined
+    at updateShippingCost (http://127.0.0.1:8000/thanh-toan.html:888:13)
+    at HTMLInputElement.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:596:17)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:622:29)
+[   35589ms] ReferenceError: updateTotalCost is not defined
+    at updateShippingCost (http://127.0.0.1:8000/thanh-toan.html:888:13)
+    at HTMLInputElement.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:596:17)
+    at HTMLDocument.<anonymous> (http://127.0.0.1:8000/thanh-toan.html:622:29)

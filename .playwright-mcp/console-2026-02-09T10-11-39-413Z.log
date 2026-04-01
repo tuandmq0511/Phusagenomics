@@ -1,0 +1,71 @@
+[    2876ms] [ERROR] Error loading admin messages: TypeError: Failed to fetch
+    at window.fetch (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1177:39)
+    at loadAdminMessages (http://127.0.0.1:8000/:9904:5)
+    at startAdminMessagePolling (http://127.0.0.1:8000/:9832:9)
+    at openAdminChat (http://127.0.0.1:8000/:9128:5)
+    at toggleAdminChat (http://127.0.0.1:8000/:9062:9)
+    at HTMLDivElement.onclick (http://127.0.0.1:8000/:8209:167) @ http://127.0.0.1:8000/:9952
+[    2878ms] [ERROR] Error loading admin messages: TypeError: Failed to fetch
+    at window.fetch (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1177:39)
+    at loadAdminMessages (http://127.0.0.1:8000/:9904:5)
+    at openAdminChat (http://127.0.0.1:8000/:9111:5)
+    at toggleAdminChat (http://127.0.0.1:8000/:9062:9)
+    at HTMLDivElement.onclick (http://127.0.0.1:8000/:8209:167) @ http://127.0.0.1:8000/:9952
+[    2878ms] [ERROR] Error loading admin messages: TypeError: Failed to fetch
+    at window.fetch (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1177:39)
+    at loadAdminMessages (http://127.0.0.1:8000/:9904:5)
+    at startAdminMessagePolling (http://127.0.0.1:8000/:9832:9)
+    at initAdminChatBroadcasting (http://127.0.0.1:8000/:9586:9)
+    at openAdminChat (http://127.0.0.1:8000/:9108:5)
+    at toggleAdminChat (http://127.0.0.1:8000/:9062:9)
+    at HTMLDivElement.onclick (http://127.0.0.1:8000/:8209:167) @ http://127.0.0.1:8000/:9952
+[   16354ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/userfiles/video/danh%20m%E1%BB%A5c/14036622_3840_2160_60fps.mp4:0
+[   22408ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   22408ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   22410ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/:0
+[   22410ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   24052ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   24052ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   24052ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/:0
+[   24052ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/:0
+[   60942ms] [ERROR] Error loading admin messages: TypeError: Failed to fetch
+    at window.fetch (http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1177:39)
+    at loadAdminMessages (http://127.0.0.1:8000/:9904:5)
+    at http://127.0.0.1:8000/:9826:13 @ http://127.0.0.1:8000/:9952
+[   62380ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/userfiles/video/danh%20m%E1%BB%A5c/14036622_3840_2160_60fps.mp4:0
+[   71991ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/customer/profile.html:2637
+[   71991ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:2637
+[   71992ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/customer/profile.html:2637
+[   71992ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:2637
+[   71999ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/customer/profile.html:0
+[   71999ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:0
+[   71999ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/customer/profile.html:0
+[   71999ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:0
+[   72058ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1
+[   72058ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1
+[   72058ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1
+[   72058ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/_debugbar/assets/javascript?v=1706048308:1
+[   72162ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/customer/profile.html:0
+[   72162ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:0
+[   72162ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/customer/profile.html:0
+[   72162ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:0
+[   72162ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ http://127.0.0.1:8000/customer/profile.html:0
+[   72162ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:0
+[   72162ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ http://127.0.0.1:8000/customer/profile.html:0
+[   72162ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ http://127.0.0.1:8000/customer/profile.html:0
+[   72190ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72190ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72190ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   72190ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72191ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72191ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72191ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   72191ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72412ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72412ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72412ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   72412ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72413ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff2 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72413ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
+[   72413ms] [WARNING] Failed to decode downloaded font: http://127.0.0.1:8000/frontend/fonts/SVN-Shape.woff @ https://mc.yandex.ru/metrika/tag.js:377
+[   72413ms] [WARNING] OTS parsing error: invalid sfntVersion: 589320300 @ https://mc.yandex.ru/metrika/tag.js:377
